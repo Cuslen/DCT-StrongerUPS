@@ -1,0 +1,9 @@
+{
+  "id": "StrongerUPS",
+  "name": "Stronger UPS (x2)",
+  "version": "1.0.0",
+  "author": "Cuslen",
+  "description": "The 30 kW UPS delivers 60 kW. Combining UPS units in a power combiner then adds up to more power.",
+  "min_modkit": "0.1.0",
+  "multiplayer": "host_only"
+}

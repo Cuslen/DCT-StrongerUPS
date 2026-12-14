@@ -1,0 +1,13 @@
+{
+  "tweaks": [
+    {
+      // UPS 30 kW (BP_DCT_UpsLarge_C). A power combiner passes on the sum of its inputs,
+      // so 5 UPS units give 5 x 60 kW = 300 kW instead of 150 kW.
+      // Change the factor and press Ctrl+F7 in game to try another value.
+      "target": "all:BP_DCT_UpsLarge_C",
+      "mul": {
+        "CapacityKW": 2   // 30 -> 60 kW
+      }
+    }
+  ]
+}
