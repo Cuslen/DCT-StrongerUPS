@@ -4,6 +4,8 @@ The 30 kW UPS delivers 60 kW.
 
 *Unofficial community mod. Not made, endorsed or supported by the developer of DataCenter Tycoon.*
 
+**Download:** [Nexus Mods](https://www.nexusmods.com/datacentertycoon/mods/12) or the zip under [Releases](../../releases).
+
 ## Why
 
 A power combiner has no limit of its own: it passes on the sum of its input devices. Two 160 kW transformers show
